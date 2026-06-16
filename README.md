@@ -53,7 +53,9 @@ A full-stack web application that helps users create professional, ATS-optimized
 - Download your resume as a PDF using browser print
 
 ---
-
+## How it looks
+![not found](image.png) ![not found](image-1.png)
+![not found](image-2.png)
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
